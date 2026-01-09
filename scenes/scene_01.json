@@ -1,0 +1,169 @@
+{
+  "name": "Test Scene",
+  "start_time": 0.0,
+  "description": "Example scene showing how to define sprites and animations",
+  "sprites": [
+    {
+      "name": "snowflake_01",
+      "x": 0.5,
+      "y": 0.7,
+      "visible": false,
+      "parts": {
+        "center": [
+          0
+        ],
+        "arms": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      }
+    },
+    {
+      "name": "person",
+      "x": 0.5,
+      "y": 0.4,
+      "visible": false,
+      "parts": {
+        "body": [
+          462,
+          463,
+          464,
+          494,
+          495,
+          496,
+          526,
+          527,
+          528,
+          558,
+          559,
+          560
+        ],
+        "head": [
+          334,
+          335,
+          336,
+          366,
+          367,
+          368,
+          398,
+          399,
+          400
+        ],
+        "left_arm": [
+          461,
+          492,
+          524
+        ],
+        "right_arm": [
+          465,
+          498,
+          530
+        ],
+        "left_leg": [
+          590,
+          622
+        ],
+        "right_leg": [
+          592,
+          624
+        ]
+      },
+      "part_positions": {
+        "right_arm": {
+          "down": [
+            465,
+            498,
+            530
+          ],
+          "up": [
+            402,
+            434,
+            465
+          ]
+        }
+      },
+      "initial_part_positions": {
+        "right_arm": "down"
+      }
+    }
+  ],
+  "keyframes": [
+    {
+      "time": 0.5,
+      "action": "turn_on",
+      "target": "snowflake_01",
+      "value": true,
+      "comment": "Turn on snowflake"
+    },
+    {
+      "time": 1.0,
+      "action": "set_visible",
+      "target": "snowflake_01",
+      "value": true
+    },
+    {
+      "time": 2.0,
+      "action": "turn_on",
+      "target": "person",
+      "value": true
+    },
+    {
+      "time": 2.5,
+      "action": "set_visible",
+      "target": "person",
+      "value": true
+    },
+    {
+      "time": 3.0,
+      "action": "move_part",
+      "target": "person:right_arm",
+      "value": {
+        "positions": [
+          "down",
+          "up"
+        ]
+      },
+      "comment": "Move arm to up position"
+    },
+    {
+      "time": 3.3,
+      "action": "move_part",
+      "target": "person:right_arm",
+      "value": {
+        "positions": [
+          "up",
+          "down"
+        ]
+      },
+      "comment": "Move arm back to down position"
+    },
+    {
+      "time": 3.6,
+      "action": "move_part",
+      "target": "person:right_arm",
+      "value": {
+        "positions": [
+          "down",
+          "up"
+        ]
+      },
+      "comment": "Move arm to up position again (waving)"
+    },
+    {
+      "time": 3.9,
+      "action": "move_part",
+      "target": "person:right_arm",
+      "value": {
+        "positions": [
+          "up",
+          "down"
+        ]
+      },
+      "comment": "Move arm back to down position"
+    }
+  ]
+}

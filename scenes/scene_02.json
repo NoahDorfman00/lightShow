@@ -1,0 +1,66 @@
+{
+  "name": "Opening Scene",
+  "start_time": 0.0,
+  "description": "Example scene showing how to define sprites and animations",
+  "sprites": [
+    {
+      "name": "snowflake_01",
+      "x": 0.5,
+      "y": 0.7,
+      "visible": false,
+      "parts": {
+        "center": [0],
+        "arms": [1, 2, 3, 4, 5, 6]
+      }
+    },
+    {
+      "name": "reindeer_01",
+      "x": 0.5,
+      "y": 0.4,
+      "visible": false,
+      "parts": {
+        "body": [0, 1, 2, 3],
+        "head": [4, 5],
+        "antlers": [6, 7, 8],
+        "legs": [9, 10, 11, 12]
+      }
+    }
+  ],
+  "keyframes": [
+    {
+      "time": 0.5,
+      "action": "turn_on",
+      "target": "snowflake_01",
+      "value": true,
+      "comment": "Turn on snowflake"
+    },
+    {
+      "time": 1.0,
+      "action": "set_visible",
+      "target": "snowflake_01",
+      "value": true
+    },
+    {
+      "time": 2.0,
+      "action": "turn_on",
+      "target": "reindeer_01",
+      "value": true
+    },
+    {
+      "time": 2.5,
+      "action": "set_visible",
+      "target": "reindeer_01",
+      "value": true
+    },
+    {
+      "time": 3.0,
+      "action": "move_part",
+      "target": "reindeer_01:antlers",
+      "value": {
+        "part": "antlers",
+        "positions": ["up", "down"]
+      },
+      "comment": "Animate reindeer antlers moving"
+    }
+  ]
+}
